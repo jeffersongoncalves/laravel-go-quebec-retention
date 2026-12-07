@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-retention?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 retention (s. 23: destroy or anonymize once the purposes are achieved) for [Laravel for Go](https://go.laravel.com): once a column's retention period ends, anonymize it with its own strategy (`Keep` columns are nullified: the legal duty to keep them ended too). Runs daily; tombstones make it idempotent and let `quebec:retention-reapply` erase data a backup restore brought back. The work is the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine's, over the retention periods declared with [laravel-go-quebec](https://github.com/jeffersongoncalves/laravel-go-quebec).
 
 Go port of [jeffersongoncalves/laravel-quebec-retention](https://github.com/jeffersongoncalves/laravel-quebec-retention).
